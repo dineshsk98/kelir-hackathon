@@ -29,3 +29,5 @@ dist/
 skills-lock.json
 # Server deployment secrets: never commit; deploy.env.example stays tracked
 /deploy.env
+
+devpost/video/
